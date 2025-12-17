@@ -8,12 +8,12 @@ Welcome to **QueryNest**,QueryNest is a platform where user can post a query abo
 
 | Detail                 | Information                                                                        |
 | ---------------------- | ---------------------------------------------------------------------------------- |
-| **GitHub Server site** | [QueryNest-server](https://github.com/atikur-2003/querynest-server)         |
+| **GitHub Server site** | [QueryNest-server](https://github.com/atikur-2003/querynest-server)         
 | **Live Site client**   | [QueryNest-firebase](https://querynest-aa129.web.app/)                                   
 
 ## 🌐 Live Site
 
-[🔗 Deployed App](#) _(https://querynest-aa129.web.app/)_
+[🔗 Deployed App](#) _(https://querynest-aa129.web.app/)
 
 
 ## 🛠️ Tech Stack
